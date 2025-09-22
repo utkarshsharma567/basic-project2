@@ -1,6 +1,6 @@
 import React, { use } from 'react'
 import { useState } from 'react';
-import Card from './card';
+import Card from './Card';
 
 function Main() {
 const [data,setData] = useState();
